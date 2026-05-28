@@ -1,0 +1,6 @@
+{
+  "name": "Outlaw Survival RPG",
+  "description": "An open-world multiplayer survival simulator inspired by GTA V with dynamic weather, crafting, heist exploration, base-building facilities, and AI-narrated RPG events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
